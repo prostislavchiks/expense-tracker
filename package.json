@@ -1,0 +1,23 @@
+{
+  "name": "expense-tracker",
+  "version": "1.0.0",
+  "description": "Мой трекер расходов",
+  "author": "Rostik",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable"
+  },
+  "build": {
+    "appId": "com.rostik.expensetracker",
+    "productName": "Expense Tracker",
+    "icon": "build/icon.png",
+    "win": {
+      "target": ["portable"]
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0"
+  }
+}
